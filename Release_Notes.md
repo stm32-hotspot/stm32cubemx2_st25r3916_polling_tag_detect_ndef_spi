@@ -6,6 +6,26 @@ This example demonstrates how to use the ST25R3916 part driver with STM32CubeMX2
 
 # Update history
 
+<label for="collapse-v-1-0-1" aria-hidden="true">**1.0.1 / 04-December-2026**</label>
+<div>
+
+
+## Main changes
+
+### Patch release
+
+Use the 1.0.1 version of the librfal6 and the 1.0.1 version of the libndef6.
+
+## Known limitations
+
+No limitation raised for this example.
+
+## Dependencies
+
+Configuration and code generation features require STM32CubeMX2 >= 1.2.0.
+
+</div>
+
 <label for="collapse-v-1-0-0" aria-hidden="true">**1.0.0 / 22-July-2026**</label>
 <div>
 

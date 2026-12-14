@@ -609,12 +609,12 @@
         "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.libndef6.1.0.0",
-        "folder": "misc/STMicroelectronics.libndef6.1.0.0"
+        "packName": "STMicroelectronics.libndef6.1.0.1",
+        "folder": "misc/STMicroelectronics.libndef6.1.0.1"
       },
       {
-        "packName": "STMicroelectronics.librfal6.1.0.0",
-        "folder": "misc/STMicroelectronics.librfal6.1.0.0"
+        "packName": "STMicroelectronics.librfal6.1.0.1",
+        "folder": "misc/STMicroelectronics.librfal6.1.0.1"
       },
       {
         "packName": "STMicroelectronics.mcp2562fd_hw-part.2.1.0",
@@ -673,12 +673,14 @@
       "EWARM": {
         "outputPath": "c562re_nfc06a1_st25r3916_polling_tag_detect_ndef_spi_ewarm",
         "toolchain": "IAR",
+        "buildProfile": "Debug",
         "exportSource": "include-packs-from-local",
         "removeBoard": true
       }
     },
     "lastUsedFormat": "EWARM"
-  }
+  },
+  "version": 2
 }"""
 "File: .settings/exti.store.json" = """
 {
@@ -2319,8 +2321,8 @@ solution:
     - pack: STMicroelectronics::crystal_hw-part@2.2.0
     - pack: STMicroelectronics::esd_hw-part@2.2.0
     - pack: STMicroelectronics::led_hw-part@2.5.0
-    - pack: STMicroelectronics::libndef6@1.0.0
-    - pack: STMicroelectronics::librfal6@1.0.0
+    - pack: STMicroelectronics::libndef6@1.0.1
+    - pack: STMicroelectronics::librfal6@1.0.1
     - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
     - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
     - pack: STMicroelectronics::st-link_hw-part@2.1.0
@@ -2547,7 +2549,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "4803b15f-d46f-41f5-8055-f61c547e5f34",
-        "componentDescriptionId": "STMicroelectronics.libndef6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.0#Lib_NDEF6_Code_Condition",
+        "componentDescriptionId": "STMicroelectronics.libndef6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.1#libndef6 CFG Condition",
         "label": "STM32CubeMX2 Config:libndef6",
         "expanded": true,
         "userAdded": true
@@ -2651,7 +2653,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "3d2cb74c-b647-4d43-8f49-64509a272d28",
-        "componentDescriptionId": "STMicroelectronics.libndef6.1.0.0$STMicroelectronics::Network:libndef6:Core@1.0.0",
+        "componentDescriptionId": "STMicroelectronics.libndef6.1.0.1$STMicroelectronics::Network:libndef6:Core@1.0.1",
         "label": "libndef6:Core",
         "expanded": true,
         "userAdded": false
@@ -2659,7 +2661,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "dcd50a66-aa11-4d29-a98b-e60039fa305c",
-        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0#Lib_RFAL6_Code_Condition",
+        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1#librfal6 CFG Condition",
         "label": "STM32CubeMX2 Config:librfal6",
         "expanded": true,
         "userAdded": true
@@ -2667,7 +2669,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "bfb53493-eefd-4164-a6b9-1adae8bce298",
-        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:rfal6:Core@1.0.0",
+        "componentDescriptionId": "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:rfal6:Core@1.0.1",
         "label": "rfal6:Core",
         "expanded": true,
         "userAdded": false
@@ -4026,7 +4028,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.libndef6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.0#Lib_NDEF6_Code_Condition": [
+      "STMicroelectronics.libndef6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.1#libndef6 CFG Condition": [
         {
           "index": 10,
           "instanceId": "4e906f63-18a7-4996-b3a6-7ec6daa30f40",
@@ -4034,14 +4036,13 @@ solution:
           "settings": {
             "parameters": {
               "info": {
-                "label": "MX_ST25R3916_1",
-                "NFC6ChipsNDEF": "ST25R3916_NDEF"
+                "label": "MX_ST25R3916_1"
               }
             }
           }
         }
       ],
-      "STMicroelectronics.librfal6.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0#Lib_RFAL6_Code_Condition": [
+      "STMicroelectronics.librfal6.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1#librfal6 CFG Condition": [
         {
           "index": 11,
           "instanceId": "ae79dc3d-9af2-40f9-9715-7dfaf1654a0e",
@@ -4049,8 +4050,7 @@ solution:
           "settings": {
             "parameters": {
               "info": {
-                "label": "MX_ST25R3916_1",
-                "NFC6Chips": "ST25R3916"
+                "label": "MX_ST25R3916_1"
               }
             }
           }
@@ -4604,10 +4604,10 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:SPI@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
-    - component: STMicroelectronics::Network:libndef6:Core@1.0.0
-    - component: STMicroelectronics::Network:rfal6:Core@1.0.0
-    - component: STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.0
-    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.0
+    - component: STMicroelectronics::Network:libndef6:Core@1.0.1
+    - component: STMicroelectronics::Network:rfal6:Core@1.0.1
+    - component: STMicroelectronics::Network:STM32CubeMX2 Config:libndef6@1.0.1
+    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal6@1.0.1
     - component: STMicroelectronics::Utility:Basic stdio:Core@1.0.0
     - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
@@ -4632,4 +4632,4 @@ project:
 ["Project Description"]
 workingAreaId = "c31e6e22-e577-4a72-9ef3-ab37d6f5b0e4"
 version = "1"
-mx2Version = "1.1.0"
+mx2Version = "1.2.0"
